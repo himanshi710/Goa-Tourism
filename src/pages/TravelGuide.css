@@ -1,0 +1,1048 @@
+:root {
+  --teal: #087f8c;
+  --coral: #ff6b5a;
+
+  --guide-bg: #fffdf8;
+  --guide-soft: #f3f8f7;
+
+  --guide-dark: #103b3d;
+  --guide-text: #17352b;
+  --guide-muted: #71807b;
+
+  --guide-border: #dfe9e6;
+}
+
+
+/* =====================================================
+   PAGE
+===================================================== */
+
+.travel-guide-page {
+  background: var(--guide-bg);
+
+  color: var(--guide-text);
+
+  overflow: hidden;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.guide-hero {
+  position: relative;
+
+  min-height: 760px;
+
+  display: flex;
+  align-items: center;
+
+  color: #fff;
+
+  background:
+    url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfJGz4erzP-xWwbBirZ3vj_PiLmlSyFPhJjnaHnd-1KA&s=10")
+    center / cover no-repeat;
+}
+
+.guide-hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(6, 40, 42, .91),
+      rgba(6, 40, 42, .62),
+      rgba(6, 40, 42, .18)
+    );
+}
+
+.guide-hero-content {
+  position: relative;
+
+  z-index: 2;
+}
+
+.guide-eyebrow {
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  margin-bottom: 30px;
+
+  font-size: 9px;
+
+  font-weight: 800;
+
+  letter-spacing: 3px;
+}
+
+.guide-eyebrow span {
+  width: 38px;
+  height: 1px;
+
+  background: var(--coral);
+}
+
+.guide-hero-content h1 {
+  margin: 0;
+
+  font-size: clamp(65px, 9vw, 120px);
+
+  line-height: .86;
+
+  font-weight: 500;
+
+  letter-spacing: -6px;
+}
+
+.guide-hero-content h1 em {
+  color: #b9edf0;
+
+  font-family: Georgia, serif;
+
+  font-weight: 400;
+}
+
+.guide-hero-content > p {
+  max-width: 580px;
+
+  margin: 38px 0 0;
+
+  color: rgba(255,255,255,.78);
+
+  font-size: 15px;
+
+  line-height: 1.9;
+}
+
+
+/* HERO META */
+
+.guide-hero-meta {
+  display: flex;
+
+  margin-top: 45px;
+}
+
+.guide-hero-meta div {
+  padding: 0 30px;
+
+  border-left: 1px solid rgba(255,255,255,.28);
+}
+
+.guide-hero-meta div:first-child {
+  padding-left: 0;
+
+  border-left: 0;
+}
+
+.guide-hero-meta strong {
+  display: block;
+
+  font-family: Georgia, serif;
+
+  font-size: 27px;
+
+  font-weight: 400;
+}
+
+.guide-hero-meta span {
+  display: block;
+
+  margin-top: 6px;
+
+  color: rgba(255,255,255,.6);
+
+  font-size: 8px;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1.5px;
+}
+
+
+/* SCROLL */
+
+.guide-scroll {
+  position: absolute;
+
+  right: 6%;
+  bottom: 35px;
+
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+
+  font-size: 8px;
+
+  letter-spacing: 2px;
+}
+
+.guide-scroll div {
+  width: 55px;
+  height: 1px;
+
+  background: #fff;
+}
+
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+.guide-intro {
+  padding: 125px 0;
+}
+
+.guide-intro-grid {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 100px;
+}
+
+.guide-intro .section-title > span {
+  color: var(--teal);
+
+  font-size: 9px;
+
+  font-weight: 800;
+
+  letter-spacing: 3px;
+}
+
+.guide-intro .section-title h2 {
+  margin-top: 20px;
+
+  font-size: clamp(48px, 5vw, 72px);
+
+  line-height: .93;
+
+  letter-spacing: -3px;
+
+  font-weight: 500;
+}
+
+.guide-intro .section-title h2 em {
+  color: var(--teal);
+
+  font-family: Georgia, serif;
+
+  font-weight: 400;
+}
+
+.guide-intro-copy {
+  padding-top: 8px;
+}
+
+.guide-large-text {
+  margin: 0;
+
+  font-size: 19px;
+
+  line-height: 1.75;
+}
+
+.guide-intro-copy > p:not(.guide-large-text) {
+  margin-top: 27px;
+
+  color: var(--guide-muted);
+
+  font-size: 14px;
+
+  line-height: 1.9;
+}
+
+
+/* POINTS */
+
+.guide-points {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  margin-top: 40px;
+
+  border-top: 1px solid var(--guide-border);
+}
+
+.guide-points div {
+  padding: 22px 15px 0 0;
+
+  border-right: 1px solid var(--guide-border);
+}
+
+.guide-points div:not(:first-child) {
+  padding-left: 18px;
+}
+
+.guide-points div:last-child {
+  border-right: 0;
+}
+
+.guide-points span {
+  display: block;
+
+  color: var(--teal);
+
+  font-family: Georgia, serif;
+
+  font-size: 22px;
+}
+
+.guide-points strong {
+  display: block;
+
+  margin-top: 7px;
+
+  color: var(--guide-text);
+
+  font-size: 9px;
+
+  line-height: 1.5;
+
+  text-transform: uppercase;
+
+  letter-spacing: .8px;
+}
+
+
+/* =====================================================
+   GUIDE SECTION
+===================================================== */
+
+.guide-section {
+  padding: 110px 0 130px;
+
+  background: var(--guide-soft);
+}
+
+
+/* HEADING */
+
+.guide-heading {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-end;
+
+  gap: 60px;
+
+  margin-bottom: 60px;
+}
+
+.guide-heading > div > span {
+  color: var(--teal);
+
+  font-size: 9px;
+
+  font-weight: 800;
+
+  letter-spacing: 3px;
+}
+
+.guide-heading h2 {
+  margin: 18px 0 0;
+
+  font-size: clamp(48px, 5vw, 70px);
+
+  line-height: .93;
+
+  font-weight: 500;
+
+  letter-spacing: -3px;
+}
+
+.guide-heading h2 em {
+  color: var(--teal);
+
+  font-family: Georgia, serif;
+
+  font-weight: 400;
+}
+
+.guide-heading > p {
+  max-width: 410px;
+
+  margin: 0;
+
+  color: var(--guide-muted);
+
+  font-size: 13px;
+
+  line-height: 1.9;
+}
+
+
+/* =====================================================
+   GUIDE GRID
+===================================================== */
+
+.guide-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 22px;
+}
+
+
+/* =====================================================
+   GUIDE CARD
+===================================================== */
+
+.guide-card {
+  position: relative;
+
+  min-height: 390px;
+
+  padding: 30px 29px;
+
+  background: #fff;
+
+  border: 1px solid var(--guide-border);
+
+  overflow: hidden;
+
+  transition:
+    transform .4s ease,
+    box-shadow .4s ease,
+    border-color .4s ease;
+}
+
+.guide-card:hover {
+  transform: translateY(-8px);
+
+  border-color: rgba(8,127,140,.4);
+
+  box-shadow:
+    0 25px 60px rgba(16,61,46,.10);
+}
+
+
+/* TOP */
+
+.guide-card-top {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+.guide-number {
+  color: #c3ceca;
+
+  font-family: Georgia, serif;
+
+  font-size: 16px;
+
+  transition: .35s ease;
+}
+
+.guide-card:hover .guide-number {
+  color: var(--coral);
+}
+
+
+/* ICON */
+
+.guide-icon {
+  width: 48px;
+  height: 48px;
+
+  display: grid;
+
+  place-items: center;
+
+  border: 1px solid #cfe2e3;
+
+  border-radius: 50%;
+
+  color: var(--teal);
+
+  background: #f1f9f9;
+
+  transition: .4s ease;
+}
+
+.guide-card:hover .guide-icon {
+  background: var(--teal);
+
+  color: #fff;
+
+  border-color: var(--teal);
+
+  transform: rotate(8deg);
+}
+
+
+/* CATEGORY */
+
+.guide-category {
+  display: block;
+
+  margin-top: 32px;
+
+  color: var(--teal);
+
+  font-size: 8px;
+
+  font-weight: 800;
+
+  letter-spacing: 2px;
+}
+
+
+/* TITLE */
+
+.guide-card h3 {
+  margin: 13px 0 0;
+
+  color: var(--guide-text);
+
+  font-family: Georgia, serif;
+
+  font-size: 27px;
+
+  font-weight: 400;
+
+  line-height: 1.1;
+}
+
+
+/* TEXT */
+
+.guide-card p {
+  margin: 17px 0 0;
+
+  color: var(--guide-muted);
+
+  font-size: 12px;
+
+  line-height: 1.8;
+}
+
+
+/* DETAIL */
+
+.guide-detail {
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  margin-top: 23px;
+
+  color: #657570;
+
+  font-size: 8px;
+
+  font-weight: 800;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+}
+
+.guide-detail > span {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: var(--teal);
+
+  transition: .3s ease;
+}
+
+.guide-card:hover .guide-detail > span {
+  background: var(--coral);
+
+  transform: scale(1.5);
+}
+
+
+/* BOTTOM LINE */
+
+.guide-card-line {
+  position: absolute;
+
+  left: 29px;
+  right: 29px;
+
+  bottom: 0;
+
+  height: 3px;
+
+  background: var(--teal);
+
+  transform: scaleX(0);
+
+  transform-origin: left;
+
+  transition: .45s ease;
+}
+
+.guide-card:hover .guide-card-line {
+  transform: scaleX(1);
+
+  background: var(--coral);
+}
+
+
+/* =====================================================
+   NOTE
+===================================================== */
+
+.guide-note {
+  position: relative;
+
+  min-height: 600px;
+
+  display: flex;
+
+  align-items: center;
+
+  color: #fff;
+
+  text-align: center;
+
+  background:
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2200&q=90")
+    center / cover no-repeat;
+}
+
+.guide-note-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      rgba(5,42,44,.78),
+      rgba(5,42,44,.88)
+    );
+}
+
+.guide-note .container {
+  position: relative;
+
+  z-index: 2;
+
+  width: 100%;
+}
+
+.guide-note-content {
+  max-width: 800px;
+
+  margin: auto;
+}
+
+.guide-note-content > span {
+  color: #a9e5e8;
+
+  font-size: 9px;
+
+  font-weight: 800;
+
+  letter-spacing: 3px;
+}
+
+.guide-note-content h2 {
+  margin: 25px 0;
+
+  font-size: clamp(55px, 7vw, 88px);
+
+  line-height: .9;
+
+  font-weight: 500;
+
+  letter-spacing: -5px;
+}
+
+.guide-note-content h2 em {
+  color: #b9edf0;
+
+  font-family: Georgia, serif;
+
+  font-weight: 400;
+}
+
+.guide-note-content p {
+  max-width: 600px;
+
+  margin: auto;
+
+  color: rgba(255,255,255,.7);
+
+  font-size: 14px;
+
+  line-height: 1.9;
+}
+
+
+/* SIGNATURE */
+
+.guide-note-signature {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 15px;
+
+  margin-top: 38px;
+
+  color: rgba(255,255,255,.5);
+
+  font-size: 8px;
+
+  font-weight: 800;
+
+  letter-spacing: 2px;
+}
+
+.guide-note-signature span {
+  width: 35px;
+  height: 1px;
+
+  background: var(--coral);
+}
+
+
+/* =====================================================
+   CTA
+===================================================== */
+
+.guide-cta {
+  padding: 90px 0;
+
+  background: var(--guide-bg);
+}
+
+.guide-cta-inner {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 50px;
+
+  padding: 65px 70px;
+
+  background: #edf7f6;
+
+  border: 1px solid #d7e9e7;
+}
+
+.guide-cta-inner > div > span {
+  color: var(--teal);
+
+  font-size: 9px;
+
+  font-weight: 800;
+
+  letter-spacing: 3px;
+}
+
+.guide-cta-inner h2 {
+  margin: 18px 0 0;
+
+  font-size: clamp(40px, 4.5vw, 62px);
+
+  line-height: .95;
+
+  font-weight: 500;
+
+  letter-spacing: -3px;
+}
+
+.guide-cta-inner h2 em {
+  color: var(--teal);
+
+  font-family: Georgia, serif;
+
+  font-weight: 400;
+}
+
+
+/* CTA BUTTON */
+
+.guide-cta-button {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 13px;
+
+  flex-shrink: 0;
+
+  padding: 17px 21px;
+
+  background: var(--teal);
+
+  color: #fff;
+
+  text-decoration: none;
+
+  font-size: 9px;
+
+  font-weight: 800;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1.3px;
+
+  transition: .35s ease;
+}
+
+.guide-cta-button svg {
+  transition: .35s ease;
+}
+
+.guide-cta-button:hover {
+  background: var(--coral);
+
+  transform: translateY(-3px);
+}
+
+.guide-cta-button:hover svg {
+  transform: rotate(8deg);
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+
+  .guide-intro-grid {
+    grid-template-columns: 1fr;
+
+    gap: 55px;
+  }
+
+  .guide-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .guide-heading {
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    gap: 25px;
+  }
+
+  .guide-cta-inner {
+    padding: 50px;
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 650px) {
+
+  .guide-hero {
+    min-height: 690px;
+  }
+
+  .guide-hero-content {
+    padding: 70px 20px;
+  }
+
+  .guide-eyebrow {
+    font-size: 7px;
+
+    letter-spacing: 2px;
+  }
+
+  .guide-hero-content h1 {
+    font-size: 57px;
+
+    letter-spacing: -3px;
+  }
+
+  .guide-hero-content > p {
+    font-size: 13px;
+  }
+
+  .guide-hero-meta {
+    flex-wrap: wrap;
+
+    gap: 20px;
+  }
+
+  .guide-hero-meta div {
+    padding: 0 16px;
+  }
+
+  .guide-hero-meta div:first-child {
+    padding-left: 0;
+  }
+
+  .guide-scroll {
+    display: none;
+  }
+
+
+  /* INTRO */
+
+  .guide-intro {
+    padding: 80px 0;
+  }
+
+  .guide-intro .section-title h2 {
+    font-size: 48px;
+
+    letter-spacing: -2.5px;
+  }
+
+  .guide-large-text {
+    font-size: 17px;
+  }
+
+  .guide-points {
+    grid-template-columns: 1fr;
+
+    gap: 15px;
+  }
+
+  .guide-points div,
+  .guide-points div:not(:first-child) {
+    padding: 0 0 15px;
+
+    border-right: 0;
+
+    border-bottom: 1px solid var(--guide-border);
+  }
+
+  .guide-points div:last-child {
+    border-bottom: 0;
+  }
+
+
+  /* GUIDE */
+
+  .guide-section {
+    padding: 80px 0 90px;
+  }
+
+  .guide-heading h2 {
+    font-size: 47px;
+
+    letter-spacing: -2px;
+  }
+
+  .guide-grid {
+    grid-template-columns: 1fr;
+
+    gap: 15px;
+  }
+
+  .guide-card {
+    min-height: auto;
+
+    padding: 27px 23px 30px;
+  }
+
+  .guide-card-line {
+    left: 23px;
+    right: 23px;
+  }
+
+
+  /* NOTE */
+
+  .guide-note {
+    min-height: 580px;
+  }
+
+  .guide-note-content {
+    padding: 70px 20px;
+  }
+
+  .guide-note-content h2 {
+    font-size: 52px;
+
+    letter-spacing: -3px;
+  }
+
+  .guide-note-content p {
+    font-size: 13px;
+  }
+
+  .guide-note-signature {
+    flex-direction: column;
+
+    gap: 10px;
+
+    line-height: 1.6;
+  }
+
+
+  /* CTA */
+
+  .guide-cta {
+    padding: 60px 20px;
+  }
+
+  .guide-cta-inner {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    padding: 40px 25px;
+
+    gap: 30px;
+  }
+
+  .guide-cta-inner h2 {
+    font-size: 43px;
+
+    letter-spacing: -2px;
+  }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 400px) {
+
+  .guide-hero-content h1 {
+    font-size: 51px;
+  }
+
+  .guide-intro .section-title h2 {
+    font-size: 43px;
+  }
+
+  .guide-heading h2 {
+    font-size: 42px;
+  }
+
+  .guide-note-content h2 {
+    font-size: 45px;
+  }
+
+}

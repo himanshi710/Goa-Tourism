@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --white: #ffffff;
+  --cream: #fffdf8;
+
+  --teal: #087f8c;
+  --aqua: #20b2aa;
+  --coral: #ff6b5a;
+  --orange: #f4a261;
+
+  --navy: #12343b;
+  --text: #526267;
+  --light-aqua: #e8f7f5;
+
+  --border: #e5eceb;
+  --shadow: 0 15px 45px rgba(18, 52, 59, 0.10);
+}
+:root {
+  --teal: #087f8c;
+
+  --white: #ffffff;
+  --cream: #fffdf8;
+
+  --text: #17352b;
+  --muted: #6d7b75;
+  --border: #e2e9e5;
+
+  --dark-teal: #075d67;
+  --light-teal: #e6f5f6;
+}
+:root {
+  --cream: #fffdf8;
+  --navy: #103d3a;
+  --text: #17352b;
+  --orange: #e7a84b;
+  --coral: #df7059;
+  --border: #e5ebe7;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: var(--cream);
+  color: var(--navy);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(1180px, 92%);
+  margin: auto;
+}
+
+.section {
+  padding: 100px 0;
+}
+
+.section-title {
+  max-width: 650px;
+  margin-bottom: 50px;
+}
+
+.section-title span {
+  color: var(--coral);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.section-title h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.05;
+  margin: 12px 0 18px;
+}
+
+.section-title p {
+  color: var(--text);
+  line-height: 1.8;
+}
+
+.primary-btn {
+  border: none;
+  background: var(--coral);
+  color: white;
+  padding: 15px 24px;
+  border-radius: 50px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(255, 107, 90, 0.25);
+}
+
+.secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--teal);
+  color: white;
+  padding: 15px 24px;
+  border-radius: 50px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.secondary-btn:hover {
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 70px 0;
+  }
+}
